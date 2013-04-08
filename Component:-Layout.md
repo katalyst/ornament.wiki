@@ -60,4 +60,4 @@ Things the layout component does **not** do:
 </body>
 ```
 
-**NOTE**: All `DIV` elements with a "layout--container" class are optional. Sometimes you'll want to use in the inner element as the container, other times you'll want to use to outer.
+**NOTE**: All `DIV` elements with a _layout--container_ class are optional. Sometimes you'll want to use in the inner element as the container, other times you'll want to use to outer.
