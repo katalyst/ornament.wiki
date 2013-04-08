@@ -1,4 +1,4 @@
-Sample markup:
+### Sample Markup
 
 ```html
 <nav class="nav">
