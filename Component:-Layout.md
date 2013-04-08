@@ -9,7 +9,7 @@ Things the layout component does **not** do:
 - columns/asides etc
 - navigation style/markup
 
-Sample markup:
+### Sample Markup
 
 ```html
 <body>
