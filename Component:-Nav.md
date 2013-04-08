@@ -41,3 +41,23 @@ Sample markup:
 ```
 
 **NOTE**: You can use `A`, `SPAN` and `BUTTON` elements interchangeably.
+
+### Variations
+
+```html
+<nav class="nav">
+  ...
+</nav>
+```
+
+```html
+<nav class="nav nav-horizontal">
+  ...
+</nav>
+```
+
+```html
+<nav class="nav nav-dropdown">
+  ...
+</nav>
+```
