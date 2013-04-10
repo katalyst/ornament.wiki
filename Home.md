@@ -1,16 +1,16 @@
 ### Getting Started
 
-1.  [The Generator]
-1.  [Anatomy of a Component]
-1.  [Font Lists]
-1.  [Colour Sets]
+1.  [[The Generator]]
+1.  [[Anatomy of a Component]]
+1.  [[Font Lists]]
+1.  [[Colour Sets]]
 
 ### Components Reference
 
-1.  [Component: Layout]
-1.  [Component: Nav]
+1.  [[Component: Layout]]
+1.  [[Component: Nav]]
 
 ### Misc
 
-1.  [FAQs]
-1.  [Research]
+1.  [[FAQs]]
+1.  [[Research]]
