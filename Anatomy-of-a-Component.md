@@ -4,8 +4,18 @@ Files
 Imagine you have a component that looks like this:
 
 ```html
+<!-- A component named "my-component". -->
 <div class="my-component">
+  <!-- A subcomponent on the "my-component" component. -->
   <h3 class="my-component--heading">Heading</h3>
+  ...
+</div>
+<!-- A variation of the "my-component" component. -->
+<div class="my-component my-component-highlighted">
+  ...
+</div>
+<!-- A different version of the "my-component". -->
+<div class="my-component-diff">
   ...
 </div>
 ```
