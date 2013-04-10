@@ -31,50 +31,11 @@ app/assets/stylesheets/components/_my-component.css.scss
 Class Names
 -----------
 
-Imagine we have a `navigation` component:
+Double dashes (`--`) are used to mark subcomponents.
 
-```html
-<nav class="navigation">
-  ...
-</nav>
-```
-
-A variation of this component would be done like so:
-
-```html
-<nav class="navigation navigation-dropdown">
-</nav>
-```
-
-> **Note**: Variations can be used as extensions to a class, or as standalone classes.
-> For example, both of these are legitimate variations of a component:
->
-> ```html
-> <div class="header">
->   ...
-> </div>
-> <!-- standalone class -->
-> <div class="header-special">
->   ...
-> </div>
-> ```
->
-> ```html
-> <a class="button">
->   ...
-> </div>
-> <!-- extension of the button class -->
-> <a class="button button-secondary">
->   ...
-> </a>
-> ```
-
-Subcomponents are done like this:
-
-```html
-<nav class="navigation">
-  <ul>
-    <li class="navigation--important-item">...</li>
-  </ul>
-</nav>
-```
+| Class                 | Where to look for SCSS declaration                        |
+|-----------------------|-----------------------------------------------------------|
+| `navigation`          | `_navigation.css.scss`                                    |
+| `navigation-dropdown` | `_navigation.css.scss` or `_navigation-dropdown.css.scss` |
+| `layout--container`   | `_layout.css.scss`                                        |
+| `layout-open--header` | `_layout.css.scss` or `_layout-open.css.scss`             |
