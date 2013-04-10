@@ -1,11 +1,16 @@
-```
-app/assets/javascripts/application.js
-app/assets/javascripts/components/...
-app/assets/stylesheets/application.css.scss
-app/assets/stylesheets/components/...
-app/assets/stylesheets/ornament/...
-app/views/application/styleguide.html.erb
-app/views/layouts/application.html.erb
-app/views/layouts/global.html.erb
-vendor/app/assets/javascripts/IE9.js
-```
+### Getting Started
+
+1.  [The Generator]
+1.  [Anatomy of a Component]
+1.  [Font Lists]
+1.  [Colour Sets]
+
+### Components Reference
+
+1.  [Component: Layout]
+1.  [Component: Nav]
+
+### Misc
+
+1.  [FAQs]
+1.  [Research]
