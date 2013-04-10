@@ -22,3 +22,17 @@ You can apply colour sets using these mixins:
 
 - `@include simple-link-colors($set);` ("ornament/utilities/simple-link-colors")
 - `@include color-set($set);` ("ornament/utilities/simple-link-colors")
+
+This makes it easy to override colours:
+
+```scss
+$outside-colors: #000 #fff;
+$inside-colors: #fff #000 #f00 #0f0;
+
+.my-component {
+  @include color-set($outside-colors);
+  > div {
+    @include color-set($inside-colors);
+  }
+}
+```
