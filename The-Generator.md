@@ -1,3 +1,5 @@
+To run the generator:
+
 ```bash
 rails generate ornament
 ```
