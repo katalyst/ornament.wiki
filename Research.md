@@ -1,4 +1,4 @@
-### Accessibility
+### Skip to Content Links
 
 http://terrillthompson.com/blog/161#comment-828
 
