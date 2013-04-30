@@ -18,3 +18,24 @@ Four columns, 5% gutters, 2% bottom gutters, with borders:
 
 2 columns, 2% gutter, no borders:  
 ``@include columns(2);``
+
+### Sample markup
+
+```html
+<div class="example-columns-1">
+  <div>
+    <h3>Heading</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus, modi adipisci unde veritatis aliquam rem at animi fuga natus cupiditate in recusandae iusto earum pariatur eaque voluptates quis necessitatibus quos!</p>
+  </div>
+  <div>
+    <h3>Heading</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus, modi adipisci unde veritatis aliquam rem at animi fuga natus cupiditate in recusandae iusto earum pariatur eaque voluptates quis necessitatibus quos!</p>
+  </div>
+</div>
+```
+
+```css
+.example-column-1 {
+  @include columns(2)
+}
+```
