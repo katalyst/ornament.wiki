@@ -12,6 +12,7 @@
 1.  [[Component: Tabs]]
 1.  [[Component: Slider]]
 1.  [[Component: Columns]]
+1.  [[Component: Accordion]]
 
 ### Misc
 
