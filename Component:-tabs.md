@@ -4,7 +4,7 @@
 
 ### Notes
 
-* Javascript required
+* Javascript required, all tabs visible if javascript isn't available
 * Reliant on the navigation component for horizontal nav styling
 
 ### Sample markup
