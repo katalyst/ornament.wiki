@@ -14,7 +14,7 @@ A SASS mixin to turn a group of `<div>`s in to columns.
 ### Examples
 
 Four columns, 5% gutters, 2% bottom gutters, with borders:  
-``@include columns(5,5%,2%,true)``
+``@include columns(5,5%,2%,true);``
 
 2 columns, 2% gutter, no borders:  
 ``@include columns(2);``
@@ -36,6 +36,6 @@ Four columns, 5% gutters, 2% bottom gutters, with borders:
 
 ```css
 .example-column-1 {
-  @include columns(2)
+  @include columns(2);
 }
 ```
