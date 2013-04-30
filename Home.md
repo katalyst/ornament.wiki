@@ -9,6 +9,9 @@
 
 1.  [[Component: Layout]]
 1.  [[Component: Nav]]
+1.  [[Component: Tabs]]
+1.  [[Component: Slider]]
+1.  [[Component: Columns]]
 
 ### Misc
 
