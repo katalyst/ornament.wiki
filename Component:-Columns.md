@@ -8,7 +8,7 @@ A SASS mixin to turn a group of `<div>`s in to columns.
 |:-----------------|:--------------|:-------------|:-------------------------------------------|
 | $count           | *integer*     |              | The number of columns
 | $gutter          | *percentage*  | 2%           | The width of the gutter between columns
-| $bottom-gutter   | *percentage*  | $gutter      | Optional bottom gutter
+| $bottom-gutter   | *percentage*  | $gutter      | Optional bottom gutter override
 | $borders         | *boolean*     | false        | Optional borders between columns
 
 ### Examples
