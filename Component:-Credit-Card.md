@@ -56,7 +56,7 @@ Pre-made credit card component based on [this concept](http://dribbble.com/shots
       <% 
         cc_years = Array.new;
         (0..10).each do |i| 
-          cc_years << Time.now.year
+          cc_years << Time.now.year + i
         end 
       %>
       <%= select_tag(:cc_expiration_year, options_for_select(cc_years)) %>
