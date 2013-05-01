@@ -9,6 +9,10 @@ Pre-made credit card component based on [this concept](http://dribbble.com/shots
 * Move floats in to a global float-left/float-right class from experimental files
 * Maybe turn the HTML/Rails parts in to a partial that we can include willy-nilly
 
+### Variants
+
+* Add a secondary class of `credit-card-mobile` to force the module in to mobile format.
+
 ### Sample markup
 
 ```html
