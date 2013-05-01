@@ -7,7 +7,6 @@ Pre-made credit card component based on [this concept](http://dribbble.com/shots
 ### Room for improvement
 
 * Move floats in to a global float-left/float-right class from experimental files
-* Responsiveness
 * Maybe turn the HTML/Rails parts in to a partial that we can include willy-nilly
 
 ### Sample markup
