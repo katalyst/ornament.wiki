@@ -14,6 +14,7 @@
 1.  [[Component: Columns]]
 1.  [[Component: Accordion]]
 1.  [[Component: Tooltips]]
+1.  [[Component: Credit Card]]
 
 ### Misc
 
