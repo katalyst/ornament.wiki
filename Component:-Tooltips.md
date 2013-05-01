@@ -19,6 +19,11 @@ Mega tooltip anchors require the attribute `data-tooltip-id` and optionally the 
 * bottom
 * left
 
+### Room for improvement
+
+* Reposition the tooltip if it goes off the edge of the screen
+* If it goes off the top of the screen and is an "up" direction tooltip, adjust to "bottom" direction tooltip?
+
 ### Example markup
 
 ```html
