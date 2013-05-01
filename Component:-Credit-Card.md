@@ -1,4 +1,4 @@
-Pre-made credit card component based on [this concept](https://s3-ap-southeast-1.amazonaws.com/uploads-ap.hipchat.com/17209/71968/ka2c78oz354va2j/payments_page.jpg).
+Pre-made credit card component based on [this concept](http://dribbble.com/shots/1048397-Payments-Page?list=126315-Instagent).
 
 ### Dependancies
 
