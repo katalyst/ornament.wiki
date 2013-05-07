@@ -10,12 +10,12 @@
 ### Sample markup
 
 ```html
-<div class="tabbed">
+<div class="tabs">
   <nav class="tabs--nav navigation navigation-horizontal" role="navigation">
     <ul>
-      <li><a href="#" data-show="tab1">Tab #1</a></li>
-      <li><a href="#" data-show="tab2">Tab #2</a></li>
-      <li><a href="#" data-show="tab3">Tab #3</a></li>
+      <li><a href="#tab1">Tab #1</a></li>
+      <li><a href="#tab2">Tab #2</a></li>
+      <li><a href="#tab3">Tab #3</a></li>
     </ul>
   </nav>
 
