@@ -1,7 +1,7 @@
 ### Notes
 
 * CSS-only accordion component
-* Not compatible with IE8 or below
+* Not compatible with IE8 or below or iOS4
 * `type=radio` can be swapped for `type=checkbox` to allow for multiple panes open at the same time
 * Add `checked` to one of the inputs to show that pane by default
 * If using more than one accordion on a single page, make sure you change the `name` attribute of the inputs. They need to have one unique name for each accordion. 
