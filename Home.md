@@ -2,8 +2,7 @@
 
 1.  [[The Generator]]
 1.  [[Anatomy of a Component]]
-1.  [[Font Lists]]
-1.  [[Colour Sets]]
+1.  [[Fonts & Typefaces]]
 
 ### Components Reference
 
