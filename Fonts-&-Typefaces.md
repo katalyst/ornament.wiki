@@ -1,3 +1,5 @@
+### Font Lists
+
 Ornament uses font lists for specifying fonts. Here's an example font list:
 
 ```scss
@@ -7,8 +9,8 @@ $heading-font: (Helvetica, sans-serif)  normal  bold;
 The list has 3 parts:
 
 1.  font-family
-1.  font-style
-1.  font-weight
+2.  font-style
+3.  font-weight
 
 Coupled with the `font` mixin ("ornament/utilities/font") fonts can easily be specified and overridden:
 
@@ -52,5 +54,33 @@ And use it safely (and correctly) like this:
 ```scss
 p {
   @include font($my-font);
+}
+```
+
+### Typeface Lists
+
+Typeface lists are to font lists. Here's an example:
+
+```scss
+$heading-typeface: $heading-font 24px 1.5;
+```
+
+The list has 3 parts:
+
+1.  font
+2.  font-size
+3.  line-height
+
+Coupled with the `typeface` mixin ("ornament/utilities/typeface") typefaces can easily be specified and overridden:
+
+```scss
+$heading-typeface:    $heading-font 24px 1.5;
+$subheading-typeface: $heading-font 12px 1.0;
+
+h1 {
+  @include typeface($heading-typeface);
+  > span {
+    @include typeface($subheading-typeface);
+  }
 }
 ```
