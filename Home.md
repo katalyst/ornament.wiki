@@ -4,17 +4,6 @@
 1.  [[Anatomy of a Component]]
 1.  [[Fonts & Typefaces]]
 
-### Components Reference
-
-1.  [[Component: Layout]]
-1.  [[Component: Nav]]
-1.  [[Component: Tabs]]
-1.  [[Component: Slider]]
-1.  [[Component: Columns]]
-1.  [[Component: Accordion]]
-1.  [[Component: Tooltips]]
-1.  [[Component: Credit Card]]
-
 ### Misc
 
 1.  [[FAQs]]
