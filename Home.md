@@ -1,3 +1,5 @@
+![Ornament](logo.png)
+
 ### Getting Started
 
 1.  [[The Generator]]
