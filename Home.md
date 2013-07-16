@@ -1,4 +1,4 @@
-![Ornament](logo.png)
+![Ornament](https://raw.github.com/wiki/katalyst/ornament/logo.png)
 
 ### Getting Started
 
