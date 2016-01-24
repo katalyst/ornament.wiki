@@ -12,12 +12,12 @@ Imagine you have a component that looks like this:
 </div>
 
 <!-- A variation of the "my-component" component. -->
-<div class="my-component my-component-highlighted">
+<div class="my-component my-component__highlighted">
   ...
 </div>
 
 <!-- A different version of the "my-component". -->
-<div class="my-component-diff">
+<div class="my-component__diff">
   ...
 </div>
 ```
@@ -33,11 +33,12 @@ app/assets/stylesheets/components/_my-component.css.scss
 Class Names
 -----------
 
-Double dashes (`--`) are used to mark subcomponents.
+Double dashes (`--`) are used to mark subcomponents.  
+Double underscores (`__`) are used to mark variations.  
 
 | Class                 | Where to look for SCSS declaration                        |
 |-----------------------|-----------------------------------------------------------|
 | `navigation`          | `_navigation.css.scss`                                    |
-| `navigation-dropdown` | `_navigation.css.scss` or `_navigation-dropdown.css.scss` |
+| `navigation__dropdown`| `_navigation.css.scss`                                    |
 | `layout--container`   | `_layout.css.scss`                                        |
 | `layout-open--header` | `_layout.css.scss` or `_layout-open.css.scss`             |
