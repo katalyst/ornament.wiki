@@ -4,9 +4,12 @@
 
 1.  [[The Generator]]
 1.  [[Anatomy of a Component]]
-1.  [[Fonts & Typefaces]]
+
+### Coding Standards
+
+1. [[S/CSS Styleguide and Coding Standards]]
+1. [[HTML Styleguide and Coding Standards]]
 
 ### Misc
 
-1.  [[FAQs]]
 1.  [[Research]]
