@@ -8,7 +8,7 @@
 * Selectors should always be classes. Data attribute selectors are also acceptable. Id selectors should only ever be used as a last resort. 
 * Only use `!important` as an absolute last resort.  
 
-```
+```css
 .example-1
 .example-2,
 .example-2 .example-2--child {
@@ -18,7 +18,7 @@
 
 * Sass nesting shouldn't go deeper than three levels. Media-queries are the only exception. 
 
-```
+```css
 .example {
   .example-1 {
     .example-2 {
@@ -35,7 +35,7 @@
 * Zeros should never have a unit. 0px, 0em, 0vh are all the same as just 0. 
 * When trying to calculate a negative number, times the number by a negative number at the end, rather than adding a hyphen and stringifying the number. When sass gets "-25px" rather than -25px it can no longer perform further calculations against the number. 
 
-```
+```css
 .example {
   top: 0px; // wrong!
   left: 0;  // right!
