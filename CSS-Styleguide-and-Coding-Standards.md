@@ -50,3 +50,23 @@
 * If you find yourself using a value more than three times, consider making it a variable at the top of the component file. If it's used over multiple components then it should be moved to the `settings.scss` file.  
 * All colours should be defined in `settings.scss`  
 
+## Logical media queries
+
+* You should not be adding styling and then removing them with media queries. Instead try to only add styles by mixing min and max media queries:
+
+```scss
+// wrong!
+.example { 
+  margin-top: 10px;
+  @include media-query(800px) {
+    margin-top: 0;
+  }
+}
+
+// right!
+.example {
+  @include media-query(800px, min) {
+    margin-top: 10px;
+  }
+}
+```
