@@ -80,3 +80,12 @@ You can find more information on the [[Anatomy of a Component]] page.
   }
 }
 ```
+
+## Notable folder structure details
+
+* `stylesheets/ornament/_settings.scss` is where global site-wide sass variables are stored. 
+* `stylesheets/ornament/_core.scss` is where vendor and mixin files get included.   
+* `stylesheets/ornament/_typography.scss` is where the typography styles are kept.  
+* `stylesheets/ornament/utilities/` is the folder where mixins are kept.  
+* `stylesheets/aspects/` are for the content styling classes.  
+* `stylesheets/components/` are where the component styles go.  
