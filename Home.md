@@ -4,6 +4,7 @@
 
 1.  [[The Generator]]
 1.  [[Anatomy of a Component]]
+1.  [[Development and Releases]]
 
 ### Coding Standards
 
