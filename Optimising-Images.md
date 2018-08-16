@@ -6,7 +6,11 @@
 
 There are several handy image compression tools available on the commandline. 
 
-Here is a series of aliases you can use to optimise images via the commandline.
+Make sure you have the binaries installed:  
+
+`npm install -g optipng svgo jpegoptim-bin`
+
+Set up your aliases in a file such as `~/.image-aliases`
 
 ```bash
 ##############################################
@@ -43,6 +47,8 @@ alias osvg="find ./ -type f -name '*.svg' $IMAGE_FIND_PATH_EXCLUDES -exec $IMAGE
 alias optimiseimages="ojpg;opng;osvg"
 ```
 
-Make sure you have the binaries installed:  
+Then include these aliases in your shell config (eg. `~/.zshrc`, `~/.bashrc` etc.)
 
-`npm install -g optipng svgo jpegoptim-bin`
+```bash
+source ~/.image-optimisation-aliases
+```
