@@ -10,6 +10,7 @@
 
 1. [[CSS Styleguide and Coding Standards]]
 1. [[HTML Styleguide and Coding Standards]]
+1. [[Optimising Images]]
 
 ### Misc
 
