@@ -23,6 +23,11 @@
 1. [Scroll Reveal](https://scrollrevealjs.org/) 
 1. [ScrollMonitor](https://github.com/stutrek/scrollMonitor)
 
+### Animation
+
+1. [Anime](https://github.com/juliangarnier/anime)
+1. [GSAP](https://greensock.com/get-started-js)
+
 ### Datepicker
 
 1. [Flatpickr](https://flatpickr.js.org/examples/)
