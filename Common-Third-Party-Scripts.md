@@ -26,6 +26,7 @@
 ### Datepicker
 
 1. [Flatpickr](https://flatpickr.js.org/examples/)
+1. React - [react-dates](https://github.com/airbnb/react-dates)
 
 
 ### Modal
