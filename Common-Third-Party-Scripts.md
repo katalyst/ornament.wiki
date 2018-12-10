@@ -67,8 +67,8 @@ I'd typically recommend either localStorage or Cookies if possible, but sometime
 
 ### Other
 
-1. OCR in JS - [Tesseract](https://github.com/naptha/tesseract.js)
-1. Comment box @ mentions - [Tribute](https://github.com/zurb/tribute)
 1. Ajax made easy - [Axios](https://github.com/axios/axios)
 1. Helper functions for objects and arrays - [Lodash](https://lodash.com/)
+1. OCR in JS - [Tesseract](https://github.com/naptha/tesseract.js)
+1. Comment box @ mentions - [Tribute](https://github.com/zurb/tribute)
 1. Library of ready-to-go react hooks - [UseHooks](https://usehooks.com)
