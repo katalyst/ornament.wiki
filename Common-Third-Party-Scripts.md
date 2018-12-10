@@ -27,6 +27,8 @@
 
 1. [Anime](https://github.com/juliangarnier/anime)
 1. [GSAP](https://greensock.com/get-started-js)
+1. [FlipJS](https://github.com/googlearchive/flipjs)
+1. React - [react-flip-toolkit](https://github.com/aholachek/react-flip-toolkit)
 
 ### Datepicker
 
