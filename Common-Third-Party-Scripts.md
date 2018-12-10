@@ -30,6 +30,7 @@
 1. [FlipJS](https://github.com/googlearchive/flipjs)
 1. React - [react-flip-toolkit](https://github.com/aholachek/react-flip-toolkit)
 1. React - [react-motion](https://github.com/chenglou/react-motion)
+1. React - [react-spring](http://react-spring.surge.sh/)
 
 ### Datepicker
 
@@ -70,3 +71,4 @@ I'd typically recommend either localStorage or Cookies if possible, but sometime
 1. Comment box @ mentions - [Tribute](https://github.com/zurb/tribute)
 1. Ajax made easy - [Axios](https://github.com/axios/axios)
 1. Helper functions for objects and arrays - [Lodash](https://lodash.com/)
+1. Library of ready-to-go react hooks - [UseHooks](https://usehooks.com)
