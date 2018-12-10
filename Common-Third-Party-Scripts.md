@@ -47,10 +47,6 @@
 
 1. [Driver.js](https://kamranahmed.info/driver.js/)
 
-### Comment `@username` mentions
-
-1. [Tribute](https://github.com/zurb/tribute)
-
 ### Storage
 
 I'd typically recommend either localStorage or Cookies if possible, but sometimes you may need a more robust solution. 
@@ -61,3 +57,8 @@ I'd typically recommend either localStorage or Cookies if possible, but sometime
 
 1. [Moment](https://momentjs.com/)
 1. [DateFns](https://date-fns.org/)
+
+### Other
+
+1. OCR in JS - [Tesseract](https://github.com/naptha/tesseract.js)
+1. Comment box @ mentions - [Tribute](https://github.com/zurb/tribute)
