@@ -36,6 +36,9 @@
 1. [Flatpickr](https://flatpickr.js.org/examples/)
 1. React - [react-dates](https://github.com/airbnb/react-dates)
 
+### Charts
+
+1. React - [nivo](https://nivo.rocks/components)
 
 ### Modal
 
