@@ -1,8 +1,12 @@
 ### Lazy loading
 
-1. [LazySizes](https://github.com/aFarkas/lazysizes)
+1. [LazySizes](https://github.com/aFarkas/lazysizes) - also can polyfill `picture`/`srcset` functionality
 
 ### Position sticky / fixed elements
 
 1. React - [react-sticky-box](https://github.com/codecks-io/react-sticky-box#readme)
 1. jQuery - [StickyKit](http://leafo.net/sticky-kit/)
+
+### Drag and Drop
+
+1. React - [react-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd/)
