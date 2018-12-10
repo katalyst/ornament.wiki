@@ -29,6 +29,7 @@
 1. [GSAP](https://greensock.com/get-started-js)
 1. [FlipJS](https://github.com/googlearchive/flipjs)
 1. React - [react-flip-toolkit](https://github.com/aholachek/react-flip-toolkit)
+1. React - [react-motion](https://github.com/chenglou/react-motion)
 
 ### Datepicker
 
