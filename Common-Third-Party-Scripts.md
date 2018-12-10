@@ -19,5 +19,5 @@
 
 ### Scrolling effects
 
-1. Scroll reveal - [scroll-reveal](https://scrollrevealjs.org/) 
+1. [Scroll reveal](https://scrollrevealjs.org/) 
 1. [ScrollMonitor](https://github.com/stutrek/scrollMonitor)
