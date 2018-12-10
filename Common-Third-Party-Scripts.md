@@ -68,3 +68,4 @@ I'd typically recommend either localStorage or Cookies if possible, but sometime
 
 1. OCR in JS - [Tesseract](https://github.com/naptha/tesseract.js)
 1. Comment box @ mentions - [Tribute](https://github.com/zurb/tribute)
+1. Ajax made easy - [Axios](https://github.com/axios/axios)
