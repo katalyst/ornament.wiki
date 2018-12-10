@@ -30,3 +30,9 @@
 ### Modal
 
 1. React - [react-modal](https://github.com/reactjs/react-modal)
+
+### Storage
+
+I'd typically recommend either localStorage or Cookies if possible, but sometimes you may need a more robust solution. 
+
+1. [Store.js](https://github.com/marcuswestin/store.js/)
