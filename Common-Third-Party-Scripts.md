@@ -13,7 +13,7 @@
 
 ### Autocomplete
 
-1. [Choices](https://joshuajohnson.co.uk/Choices/) - Dependancy free
+1. [Choices](https://joshuajohnson.co.uk/Choices/)
 1. React - [react-select](https://github.com/JedWatson/react-select)
 1. React - [downshift](https://github.com/paypal/downshift)
 1. [Twitter Typeahead](https://github.com/corejavascript/typeahead.js)
@@ -37,3 +37,8 @@
 I'd typically recommend either localStorage or Cookies if possible, but sometimes you may need a more robust solution. 
 
 1. [Store.js](https://github.com/marcuswestin/store.js/)
+
+### Dates and Times
+
+1. [Moment](https://momentjs.com/)
+1. [DateFns](https://date-fns.org/)
