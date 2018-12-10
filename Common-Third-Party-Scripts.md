@@ -32,6 +32,19 @@
 
 1. React - [react-modal](https://github.com/reactjs/react-modal)
 
+### Maps
+
+1. [Leaflet](https://leafletjs.com/)
+1. React - [PigeonMaps](https://github.com/mariusandra/pigeon-maps)
+
+### Tour guide
+
+1. [Driver.js](https://kamranahmed.info/driver.js/)
+
+### Comment `@username` mentions
+
+1. [Tribute](https://github.com/zurb/tribute)
+
 ### Storage
 
 I'd typically recommend either localStorage or Cookies if possible, but sometimes you may need a more robust solution. 
