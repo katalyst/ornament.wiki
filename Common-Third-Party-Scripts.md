@@ -21,3 +21,12 @@
 
 1. [Scroll Reveal](https://scrollrevealjs.org/) 
 1. [ScrollMonitor](https://github.com/stutrek/scrollMonitor)
+
+### Datepicker
+
+1. [Flatpickr](https://flatpickr.js.org/examples/)
+
+
+### Modal
+
+1. React - [react-modal](https://github.com/reactjs/react-modal)
