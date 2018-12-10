@@ -16,3 +16,7 @@
 1. [Choices](https://joshuajohnson.co.uk/Choices/) - Dependancy free
 1. React - [react-select](https://github.com/JedWatson/react-select)
 1. React - [downshift](https://github.com/paypal/downshift)
+
+### Scrolling effects
+
+1. Scroll reveal - [scroll-reveal](https://scrollrevealjs.org/) 
