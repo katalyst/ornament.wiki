@@ -78,3 +78,4 @@ I'd typically recommend either localStorage or Cookies if possible, but sometime
 1. OCR in JS - [Tesseract](https://github.com/naptha/tesseract.js)
 1. Comment box @ mentions - [Tribute](https://github.com/zurb/tribute)
 1. Library of ready-to-go react hooks - [UseHooks](https://usehooks.com)
+1. Animated hamburgers - [Hamburgers](https://jonsuh.com/hamburgers/)
