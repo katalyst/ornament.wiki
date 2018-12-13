@@ -37,6 +37,11 @@
 1. [Flatpickr](https://flatpickr.js.org/examples/)
 1. React - [react-dates](https://github.com/airbnb/react-dates)
 
+### Dates and Times
+
+1. [Moment](https://momentjs.com/)
+1. [DateFns](https://date-fns.org/)
+
 ### Charts
 
 1. React - [nivo](https://nivo.rocks/components)
@@ -60,10 +65,10 @@ I'd typically recommend either localStorage or Cookies if possible, but sometime
 
 1. [Store.js](https://github.com/marcuswestin/store.js/)
 
-### Dates and Times
+### Copy to clipboard
 
-1. [Moment](https://momentjs.com/)
-1. [DateFns](https://date-fns.org/)
+1. [ClipboardJS](https://clipboardjs.com/)
+1. React - [react-c2c](https://github.com/solodynamo/react-c2c)
 
 ### Other
 
