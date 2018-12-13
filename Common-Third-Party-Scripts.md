@@ -14,8 +14,8 @@
 ### Autocomplete
 
 1. [Choices](https://joshuajohnson.co.uk/Choices/)
-1. React - [react-select](https://github.com/JedWatson/react-select)
 1. React - [downshift](https://github.com/paypal/downshift)
+1. React - [react-select](https://github.com/JedWatson/react-select) - Note: easier Developer Experience than Downshift, but 5x larger
 1. [Twitter Typeahead](https://github.com/corejavascript/typeahead.js)
 
 ### Scrolling effects
