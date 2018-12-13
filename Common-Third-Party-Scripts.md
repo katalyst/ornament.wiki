@@ -45,6 +45,7 @@
 ### Charts
 
 1. React - [nivo](https://nivo.rocks/components)
+1. React - [rechart](http://recharts.org/)
 
 ### Modal
 
