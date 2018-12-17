@@ -79,3 +79,4 @@ I'd typically recommend either localStorage or Cookies if possible, but sometime
 1. Comment box @ mentions - [Tribute](https://github.com/zurb/tribute)
 1. Library of ready-to-go react hooks - [UseHooks](https://usehooks.com)
 1. Animated hamburgers - [Hamburgers](https://jonsuh.com/hamburgers/)
+1. Lock scrolling for overlays in react - [react-scrolllock](https://github.com/jossmac/react-scrolllock)
