@@ -36,7 +36,7 @@
 
 1. [Flatpickr](https://flatpickr.js.org/examples/)
 1. React - [react-dates](https://github.com/airbnb/react-dates) 
-1. Reacth - [reactdatepicker](https://reactdatepicker.com/)
+1. React - [reactdatepicker](https://reactdatepicker.com/)
 
 ### Dates and Times
 
