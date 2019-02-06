@@ -47,6 +47,7 @@
 
 1. React - [nivo](https://nivo.rocks/components)
 1. React - [rechart](http://recharts.org/)
+1. Vanilla/React/Vue - [Apex Charts](https://apexcharts.com/javascript-chart-demos/)
 
 ### Modal
 
