@@ -61,6 +61,10 @@
 
 1. [Driver.js](https://kamranahmed.info/driver.js/)
 
+### Audio
+
+1. [Amplitude](https://521dimensions.com/open-source/amplitudejs)
+
 ### Storage
 
 I'd typically recommend either localStorage or Cookies if possible, but sometimes you may need a more robust solution. 
