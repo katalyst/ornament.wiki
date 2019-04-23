@@ -2,6 +2,10 @@
 
 1. [LazySizes](https://github.com/aFarkas/lazysizes) - also can polyfill `picture`/`srcset` functionality
 
+### Tabs
+
+1. React - [reach-ui tabs](https://ui.reach.tech/tabs/)
+
 ### Position sticky / fixed elements
 
 1. React - [react-sticky-box](https://github.com/codecks-io/react-sticky-box#readme)
